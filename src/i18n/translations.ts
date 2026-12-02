@@ -10,7 +10,7 @@ export const translations = {
       contact: 'Contact',
     },
     hero: {
-      role: 'Senior Front-End Engineer',
+      role: 'Senior Fullstack Engineer (frontend focus)',
       available: 'Disponible pour de nouveaux projets',
       contactCta: 'Écrivez-moi',
       statement: 'Je conçois et construis des interfaces web rapides, accessibles et durables — surtout en **React** & **TypeScript**.',
@@ -53,7 +53,7 @@ export const translations = {
       contact: 'Contact',
     },
     hero: {
-      role: 'Senior Front-End Engineer',
+      role: 'Senior Fullstack Engineer (frontend focus)',
       available: 'Available for new projects',
       contactCta: 'Get in touch',
       statement: 'I design and build fast, accessible, long-lasting web interfaces — mostly with **React** & **TypeScript**.',
@@ -167,8 +167,9 @@ export const STACK_GROUPS = [
 ];
 
 export const PROJECTS = [
-  { name: { fr: 'Vinyles', en: 'Vinyles' }, blurb: { fr: 'Une application de gestion de collection de vinyles personnelle, développée en Rails 8.1', en: 'A personal vinyl record collection tracker built with Rails 8.1' }, href: 'https://vinyles.yoann-k.com/', img: "/projects/vinyles.jpg" },
+  { name: { fr: 'recoda', en: 'recoda' }, blurb: { fr: 'Partage tes recommandations musicales, gère ta collection d\'albums et garde ta wishlist toujours à portée de main dans une seule application.', en: 'Share your music recs, manage your album collection, and keep your wishlist close at hand in a single application' }, href: 'https://apps.apple.com/app/id6837832289', img: "/projects/recoda.jpg" },
   { name: { fr: 'Gambit', en: 'Gambit' }, blurb: { fr: 'Une application PWA d\'échecs pour deux joueurs partageant un seul appareil — asseyez-vous l\'un en face de l\'autre, et jouez avec un seul téléphone (ou tablette)', en: 'A pass-and-play chess PWA for two players sharing one device — sit across from each other, prop up the phone (or tablet)' }, href: 'https://chess.yoann-k.com/', img: "/projects/gambit.jpg" },
+  { name: { fr: 'Vinyles', en: 'Vinyles' }, blurb: { fr: 'Une application de gestion de collection de vinyles personnelle, développée en Rails 8.1', en: 'A personal vinyl record collection tracker built with Rails 8.1' }, href: 'https://vinyles.yoann-k.com/', img: "/projects/vinyles.jpg" },
   { name: { fr: 'TS Fullstack Starter', en: 'TS Fullstack Starter' }, blurb: { fr: 'Monorepo TypeScript avec Next.js, tRPC, Prisma, Tailwind CSS, Turborepo et pnpm', en: 'TypeScript monorepo boilerplate with Next.js, tRPC, Prisma, Tailwind CSS, Turborepo & pnpm workspaces' }, href: 'https://github.com/yoannk-dev/ts-fullstack-starter', img: "/projects/starter.jpg" },
   { name: { fr: 'Drouot.immo', en: 'Drouot.immo' }, blurb: { fr: 'Une plateforme responsive construite de zéro, une architecture front-end scalable et maintenable. Enchères en direct', en: 'A responsive platform built from scratch, a scalable front-end architecture. Live Auction.' }, href: 'https://drouot.immo', img: "/projects/drouot-immo.jpg" },
   { name: { fr: 'Blissim', en: 'Blissim' }, blurb: { fr: 'Interface React/Next.js basée sur l\'API WordPress headless, afin de sortir du modèle monolithique classique', en: 'Built a React/Next.js front-end powered by the WordPress headless API, moving away from WordPress\'s traditional monolithic model.' }, href: 'https://blissim.fr', img: "/projects/blissim.jpg" },
