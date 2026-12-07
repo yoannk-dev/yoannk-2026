@@ -1,4 +1,5 @@
 import { useLocale } from '../../hooks/useLocale';
+import { localise } from '../../i18n/localise';
 import { STACK_GROUPS } from '../../i18n/translations';
 import { Reveal } from '../Reveal';
 import styles from './Stack.module.scss';
@@ -22,9 +23,12 @@ export default function Stack() {
         <Reveal as="div" delay={1} className={styles.stackgrid}>
           {STACK_GROUPS.map((group, i) => (
             <div className={styles.cell} key={i}>
-              <h4 className="mono">{typeof group.heading === 'string' ? group.heading : group.heading[locale]}</h4>
+              <h4 className="mono">{localise(group.heading, locale)}</h4>
               <ul>
-                {group.items.map((skill) => <li key={skill} className={styles.cellItem}>{skill}</li>)}
+                {group.items.map((skill) => {
+                  const label = localise(skill, locale);
+                  return <li key={label} className={styles.cellItem}>{label}</li>;
+                })}
               </ul>
             </div>
           ))}

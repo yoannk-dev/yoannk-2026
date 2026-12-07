@@ -20,9 +20,9 @@ describe('About', () => {
     expect(screen.getByRole('heading', { name: /profile/i })).toBeInTheDocument();
   });
 
-  it('renders the 2 aboutBody paragraphs', () => {
+  it('renders the aboutBody paragraph', () => {
     renderWithProviders(<About />);
-    expect(screen.getAllByRole('paragraph').length).toBeGreaterThanOrEqual(2);
+    expect(screen.getByText(/15 ans à livrer des produits/)).toBeInTheDocument();
   });
 
   it('renders all 3 ABOUT_META blocks with their labels', () => {

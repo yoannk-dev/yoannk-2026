@@ -3,6 +3,7 @@ import { describe, it, expect, beforeEach } from 'vitest';
 import Stack from './Stack';
 import { renderWithProviders } from '../../test/helpers';
 import { STACK_GROUPS } from '../../i18n/translations';
+import { localise } from '../../i18n/localise';
 
 describe('Stack', () => {
   beforeEach(() => {
@@ -30,22 +31,37 @@ describe('Stack', () => {
     }
   });
 
-  it('all items in each group are listed', () => {
+  it('all items in each group are listed in FR locale', () => {
     renderWithProviders(<Stack />);
     for (const group of STACK_GROUPS) {
       for (const item of group.items) {
-        expect(screen.getByText(item)).toBeInTheDocument();
+        expect(screen.getByText(localise(item, 'fr'))).toBeInTheDocument();
       }
     }
   });
 
-  it('shows "Au-delà du code" heading in FR locale', () => {
-    renderWithProviders(<Stack />);
-    expect(screen.getByText('Au-delà du code')).toBeInTheDocument();
+  it('all items in each group are listed in EN locale', () => {
+    renderWithProviders(<Stack />, { locale: 'en' });
+    for (const group of STACK_GROUPS) {
+      for (const item of group.items) {
+        expect(screen.getByText(localise(item, 'en'))).toBeInTheDocument();
+      }
+    }
   });
 
-  it('shows "Beyond code" heading in EN locale', () => {
+  it('translates skill labels in EN locale', () => {
     renderWithProviders(<Stack />, { locale: 'en' });
-    expect(screen.getByText('Beyond code')).toBeInTheDocument();
+    expect(screen.getByText('AI-assisted coding')).toBeInTheDocument();
+    expect(screen.queryByText('Coding assisté par IA')).not.toBeInTheDocument();
+  });
+
+  it('shows "Produit & équipe" heading in FR locale', () => {
+    renderWithProviders(<Stack />);
+    expect(screen.getByText('Produit & équipe')).toBeInTheDocument();
+  });
+
+  it('shows "Product & team" heading in EN locale', () => {
+    renderWithProviders(<Stack />, { locale: 'en' });
+    expect(screen.getByText('Product & team')).toBeInTheDocument();
   });
 });

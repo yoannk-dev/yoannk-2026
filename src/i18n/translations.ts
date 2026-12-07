@@ -10,10 +10,10 @@ export const translations = {
       contact: 'Contact',
     },
     hero: {
-      role: 'Senior Fullstack Engineer (frontend focus)',
+      role: 'Senior Fullstack Engineer (frontend focus) / Product Engineer',
       available: 'Disponible pour de nouveaux projets',
       contactCta: 'Écrivez-moi',
-      statement: 'Je conçois et construis des interfaces web rapides, accessibles et durables — surtout en **React** & **TypeScript**.',
+      statement: 'Je construis des fonctionnalités produit de bout en bout, du besoin utilisateur à la mise en production — surtout en **React** & **TypeScript**.',
     },
     sections: {
       about: 'Profil',
@@ -40,8 +40,7 @@ export const translations = {
     themeLight: 'Clair',
     themeDark: 'Sombre',
     aboutBody: [
-      '15 ans d\'expérience sur des plateformes à fort trafic — immobilier et e-commerce. Expert React & TypeScript, « AI enthusiast », avec une forte sensibilité pour l\'architecture front-end, la performance et l\'expérience utilisateur.',
-      'À l\'aise autant dans un rôle d\'exécution que de leadership technique.',
+      '15 ans à livrer des produits à grande échelle, dans l\'immobilier et l\'e-commerce. Une approche produit, la maîtrise de React & TypeScript, et l\'IA au quotidien.',
     ],
   },
   en: {
@@ -53,10 +52,10 @@ export const translations = {
       contact: 'Contact',
     },
     hero: {
-      role: 'Senior Fullstack Engineer (frontend focus)',
+      role: 'Senior Fullstack Engineer (frontend focus) / Product Engineer',
       available: 'Available for new projects',
       contactCta: 'Get in touch',
-      statement: 'I design and build fast, accessible, long-lasting web interfaces — mostly with **React** & **TypeScript**.',
+      statement: 'I build product features end to end, from user need to production — mostly with **React** & **TypeScript**.',
     },
     sections: {
       about: 'Profile',
@@ -83,8 +82,7 @@ export const translations = {
     themeLight: 'Light',
     themeDark: 'Dark',
     aboutBody: [
-      '15 years on high-traffic platforms — real estate and e-commerce. React & TypeScript expert, AI enthusiast, with a strong feel for front-end architecture, performance and user experience.',
-      'Equally at ease executing or leading technically.',
+      '15 years shipping products for real estate and e-commerce at scale. Product mindset, React & TypeScript craft, AI in the daily workflow.',
     ],
   },
 } as const satisfies Record<Locale, object>;
@@ -98,18 +96,29 @@ export const STATS = [
 ] as const;
 
 export const KEYWORDS = [
-  'React', 'TypeScript', 'Next.js', 'Performance', 'Architecture', 'IA', 'Micro-frontend', 'Design systems',
+  'React', 'TypeScript', 'IA', 'API', 'Performance', 'Architecture','Design systems', 'Testing', 'Monitoring'
 ];
 
 export const EXPERIENCE = [
+  {
+    period: '2026 — Now',
+    role: { fr: 'Fullstack/Product Engineer', en: 'Fullstack/Product Engineer' },
+    company: 'recoda.app - Personal project',
+    url: 'https://recoda.app',
+    description: {
+      fr: 'App sociale pour partager sa musique entre amis : recos d\'albums et de morceaux, collection de vinyles, CD et cassettes, liens d\'écoute vers sa plateforme de streaming. Conçue et développée de bout en bout : apps iOS, Android et web depuis une seule base Expo, API Hono typée, workers d\'enrichissement des métadonnées (MusicBrainz, Discogs, Cover Art Archive).',
+      en: 'Social app for sharing music with friends: album and track recs, a vinyl, CD and tape collection, and listen links to your streaming service of choice. Designed and built end to end: iOS, Android and web apps from a single Expo codebase, a typed Hono API, and background workers that enrich metadata (MusicBrainz, Discogs, Cover Art Archive).',
+    },
+    tags: ['React Native', 'Expo', 'TypeScript', 'Hono', 'PostgreSQL', 'Zod'],
+  },
   {
     period: '2023 — 2026',
     role: { fr: 'Senior Frontend Engineer', en: 'Senior Frontend Engineer' },
     company: 'Groupe SeLoger · AVIV Group',
     url: 'https://myselogerpro.com',
     description: {
-      fr: 'Lead frontend de l\'équipe Portfolio (MySeLoger Pro) — la console de gestion des biens pour les pros de l\'immobilier. Architecture micro-frontend, nouvelles features, mentorat de juniors, guilde IA',
-      en: 'Frontend lead of the Portfolio team (MySeLoger Pro) — the property-management console for real-estate pros. Micro-frontend architecture, junior mentoring, AI tooling integration.',
+      fr: 'Lead frontend de l\'équipe Portfolio (MySeLoger Pro) — la console de gestion des biens pour les pros de l\'immobilier. Nouvelles features portées de bout en bout : impliqué dès la conception et le refinement, jusqu\'au développement et à la mise en production. Architecture micro-frontend, mentorat de juniors, guilde IA.',
+      en: 'Frontend lead of the Portfolio team (MySeLoger Pro) — the property-management console for real-estate pros. Owned new features end to end: involved from design and refinement through development and production release. Micro-frontend architecture, junior mentoring, AI tooling integration.',
     },
     tags: ['React', 'Angular', 'TypeScript', 'Micro-frontend', 'Testing Library', 'Webpack'],
   },
@@ -119,8 +128,8 @@ export const EXPERIENCE = [
     company: 'Drouot Immobilier',
     url: 'https://drouot.immo',
     description: {
-      fr: 'Plateforme d\'enchères immobilières en temps réel, développée from scratch : interface d\'enchères live (WebSockets) et moteur de recherche avancé.',
-      en: 'Real-time real-estate auction platform built from scratch: live bidding UI (WebSockets) and an advanced search engine.',
+      fr: 'Plateforme d\'enchères immobilières en temps réel, construite from scratch au sein d\'une équipe produit de trois (front, back, design). Impliqué à chaque étape, des choix produit et de la conception jusqu\'à la mise en production : interface d\'enchères live (WebSockets) et moteur de recherche avancé.',
+      en: 'Real-time real-estate auction platform built from scratch in a three-person product team (front end, back end, design). Hands-on at every stage, from product decisions and design to production release: live bidding UI (WebSockets) and an advanced search engine.',
     },
     tags: ['React', 'Next.js', 'TypeScript', 'WebSockets', 'E2E'],
   },
@@ -141,8 +150,8 @@ export const EXPERIENCE = [
     company: 'Birchbox / Blissim',
     url: 'https://blissim.fr',
     description: {
-      fr: 'Responsable frontend : évolutions produit, intégrations marketing & éditoriales, management de l\'équipe front. PM de 2018 à 2020 : roadmaps trimestrielles, user stories, coordination design/dev/data.',
-      en: 'Frontend lead: product evolutions, marketing & editorial integrations, managing the front-end team. PM 2018–2020: quarterly roadmaps, user stories, design/dev/data coordination.',
+      fr: 'Frontend : évolutions produit, intégrations marketing & éditoriales, management de l\'équipe front. PM de 2018 à 2020 : roadmaps trimestrielles, user stories, coordination design/dev/data.',
+      en: 'Frontend: product evolutions, marketing & editorial integrations, managing the front-end team. PM 2018–2020: quarterly roadmaps, user stories, design/dev/data coordination.',
     },
     tags: ['React', 'WordPress', 'jQuery', 'Product'],
   },
@@ -160,10 +169,16 @@ export const EXPERIENCE = [
 ];
 
 export const STACK_GROUPS = [
-  { heading: { fr: 'Core',          en: 'Core'          }, items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS'] },
-  { heading: { fr: 'Frameworks',    en: 'Frameworks'    }, items: ['Next.js', 'Angular', 'Vue', 'Nuxt', 'Ruby on Rails'] },
-  { heading: { fr: 'Architecture',  en: 'Architecture'  }, items: ['Front-end architecture', 'Micro-frontend', 'Performance web', 'WebSockets'] },
-  { heading: { fr: 'Au-delà du code', en: 'Beyond code' }, items: ['Coding assisté par IA', 'Mentorat & leadership', 'Vision produit (ex-PM)', 'Testing & E2E'] },
+  { heading: { fr: 'Frontend & mobile', en: 'Frontend & mobile' }, items: ['React', 'React Native · Expo', 'TypeScript', 'Next.js', 'Angular', 'Vue · Nuxt'] },
+  { heading: { fr: 'Backend & data',    en: 'Backend & data'    }, items: ['Node.js · Hono', 'PostgreSQL', 'REST · GraphQL', 'Zod', { fr: 'Jobs asynchrones', en: 'Background jobs' }, 'Ruby on Rails'] },
+  { heading: { fr: 'Architecture',      en: 'Architecture'      }, items: ['Monorepo · pnpm', 'Micro-frontend', { fr: 'Temps réel (WebSockets)', en: 'Real-time (WebSockets)' }, { fr: 'Performance web', en: 'Web performance' }, 'Testing & E2E'] },
+  { heading: { fr: 'Produit & équipe',  en: 'Product & team'    }, items: [
+    { fr: 'Vision produit (ex-PM)',     en: 'Product mindset (ex-PM)' },
+    { fr: 'Conception & refinement',    en: 'Design & refinement' },
+    { fr: 'Ownership de bout en bout',  en: 'End-to-end ownership' },
+    { fr: 'Mentorat & leadership',      en: 'Mentoring & leadership' },
+    { fr: 'Coding assisté par IA',      en: 'AI-assisted coding' },
+  ] },
 ];
 
 export const PROJECTS = [
